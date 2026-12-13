@@ -1418,8 +1418,10 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
     inline-size: 56px;
     block-size: 56px;
+    aspect-ratio: 1;
     border-radius: 50%;
     background: var(--status-ok-bg);
     border: 1.5px solid var(--status-ok-text);
