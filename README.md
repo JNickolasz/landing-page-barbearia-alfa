@@ -6,13 +6,7 @@ Landing page and interactive scheduling prototype for **Barbearia Alfa**, built 
 
 ## Preview
 
-### Hero Section
 ![Barbearia Alfa Hero](docs/screenshots/hero-desktop.png)
-
-### Interactive Simulator — Client & Barber Perspectives
-| Client View (`Cliente`) | Barber Dashboard (`Barbeiro`) |
-| :---: | :---: |
-| ![Client View](docs/screenshots/simulator-client.png) | ![Barber Dashboard](docs/screenshots/simulator-barber.png) |
 
 ---
 
