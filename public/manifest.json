@@ -1,0 +1,18 @@
+{
+  "name": "Barbearia Alfa",
+  "short_name": "Alfa",
+  "description": "Agendamento exclusivo e painel de gestão da Barbearia Alfa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/logo-alfa.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
