@@ -47,6 +47,12 @@
     scroll-behavior: smooth;
   }
 
+  @media (min-width: 1200px) {
+    html {
+      font-size: 115%;
+    }
+  }
+
   body,
   h1,
   h2,
@@ -2220,6 +2226,21 @@
   @media (min-width: 1060px) {
     .benefits-grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .container {
+      inline-size: min(1240px, 100% - 3rem);
+    }
+
+    .hero-crest {
+      inline-size: 6rem;
+      block-size: 6rem;
+    }
+
+    .hero-highlights-bar {
+      max-inline-size: 52rem;
     }
   }
 
